@@ -1,10 +1,10 @@
-= Creating entities to use in tests
+## Creating entities to use in tests
 
 Suggestion from localgovdrupal/localgov_core#8
 
 If the test is checking what happens with an entity to make the entity use [`*CreationTrait`](https://api.drupal.org/api/drupal/9.0.x/search/CreationTrait)s like [`NodeCreationTrait`](https://api.drupal.org/api/drupal/core!modules!node!tests!src!Traits!NodeCreationTrait.php/trait/NodeCreationTrait), [`ContentTypeCreationTrait`](https://api.drupal.org/api/drupal/core%21modules%21node%21tests%21src%21Traits%21ContentTypeCreationTrait.php/trait/ContentTypeCreationTrait), [`BlockCreationTrait`](https://api.drupal.org/api/drupal/core%21modules%21block%21tests%21src%21Traits%21BlockCreationTrait.php/trait/BlockCreationTrait)... in preference to posting the form in the UI.
 
-= Testing creating entities
+## Testing creating entities
 
 Another suggestion for review. If the test is to actually check the creation of an entity, fill in the form explicitly field by field 'as a user' using the Mink Session:
 
