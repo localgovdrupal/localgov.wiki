@@ -1,12 +1,10 @@
 ## Namespace prefix
 
-### content type,
-### views, and 
-### module, 
+### Content types, views, and modules 
 
 Prefix is always a descriptive name with `localgov_` prefix.
     
-### fields 
+### Fields 
 
 * New, and refactored, fields drop `field_` prefix.
 * Fields with no shared storage `bundle` `_` `descriptive_name`,
