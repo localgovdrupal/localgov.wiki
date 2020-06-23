@@ -1,9 +1,9 @@
-The distribution itself centres around **services** with Local Governments provides. The services contain pages of information and interactions, or tasks, to fulfil. The pages can additionally be structured in [step-by-step](https://design-system.service.gov.uk/patterns/step-by-step-navigation/), guide and directory navigation. Information or actions can be grouped across services in **topics**.
+The distribution itself centres around **services** Local Government provides. The services contain pages of information and interactions, or tasks, to fulfil. The pages can additionally be structured with [step-by-step](https://design-system.service.gov.uk/patterns/step-by-step-navigation/), guide and directory navigation. Information or actions can be grouped across services in **topics**.
 
 ## Services
 
-* Services have a **landing page** _eg: Rubbish and Recycling_ This gives a high level overview, and links to some specific common actions _order a bin_ and other sublanding pages,
-* The **sublanding page** a second level of hierarchy _eg: Garden Waste_ Contains a more specific collection of links to actions _order a garden waste bin_ and other information _what goes in your garden waste bin_.
+* Services have a **landing page**, _eg: Rubbish and Recycling_. This gives a high level overview, and links to some specific common actions _order a bin_ and other sublanding pages,
+* The **sublanding page** a second level of hierarchy, _eg: Garden Waste_. Contains a more specific collection of links to actions for the service: _order a garden waste bin_ and other information _what goes in your garden waste bin_.
 * The **pages** contain one specific action or information for the service and can be placed directly in one Landing Page or in one Sublanding page.
 
 The hierarchy is only ever two layers deep. Surfacing information in different ways can be done with **Topics** which are not related to the service, but cross-multiple services. Thus the pages providing an action or information are posted in topics, not services landing pages that present pages for that service.
