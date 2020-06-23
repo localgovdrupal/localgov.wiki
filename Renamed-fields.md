@@ -1,6 +1,7 @@
 Fields that have been renamed while being ported to LocalGovDrupal
 
 See also: [Naming conventions](/localgovdrupal/localgov/wiki/Naming-conventions)
+For a mapping from previous sites see [Migration YAML](https://github.com/localgovdrupal/croydon_migration) and related commit comments.
 
 ## Topic List Builder paragraph fields
 
@@ -23,3 +24,7 @@ guide page | x | x |
 directory entry | | | x
 
 Note in addition to the above there was a service parent (hidden and automatically populated) on pages. This is a 1:1 mapping for the new field.
+
+## Topics
+
+The vocabulary `topics` becomes `localgov_topics`. Topic fields [have been rationalized](https://github.com/localgovdrupal/localgov_topics/issues/4) to `localgov_topics_classified` for pages that are put _into_ a topic. Fields that are used to surface those pages to be rationalised. 
