@@ -1,4 +1,4 @@
-The distribution itself centres around **services** with Local Governments provides. The services contain pages of information and interactions, or tasks, to fulfil. The pages can additionally be structured in (step-by-step)[https://design-system.service.gov.uk/patterns/step-by-step-navigation/], guide and directory navigation. Information or actions can be grouped across services in **topics**.
+The distribution itself centres around **services** with Local Governments provides. The services contain pages of information and interactions, or tasks, to fulfil. The pages can additionally be structured in [step-by-step](https://design-system.service.gov.uk/patterns/step-by-step-navigation/), guide and directory navigation. Information or actions can be grouped across services in **topics**.
 
 ## Services
 
@@ -8,11 +8,11 @@ The distribution itself centres around **services** with Local Governments provi
 
 The hierarchy is only ever two layers deep. Surfacing information in different ways can be done with **Topics** which are not related to the service, but cross-multiple services. Thus the pages providing an action or information are posted in topics, not services landing pages that present pages for that service.
 
-@todo link to demosite services section - screenshot
+`@todo link to demosite services section - screenshot`
 
 ## Step By Step
 
-Following (the pattern from gov.uk)[https://design-system.service.gov.uk/patterns/step-by-step-navigation/] this provides **pages** containing the individual steps or tasks, with an **overview** of the process.
+Following [the pattern from gov.uk](https://design-system.service.gov.uk/patterns/step-by-step-navigation/) this provides **pages** containing the individual steps or tasks, with an **overview** of the process.
 
 A step-by-step overview can, but does not have to be, placed into a service.
 Additionally a step-by-step overview can be added to topics, so it can be found collected with similar content in different services.
@@ -22,4 +22,4 @@ Additionally a step-by-step overview can be added to topics, so it can be found 
 A guide operates much as a **sublanding page** but offers additional contents and previous-next pagination. It has an **overview** of the contents and description of the guide, and **pages** that contain the individual information or tasks.
 
 A guide overview can, but does not have to be, placed into a service.
-Additionally a guide overview can be added to topics, so it can be found collected with similar content in different services. (@tobeconfirmed)[https://github.com/localgovdrupal/localgov_topics/issues/4] As guides contain a specific set of content the topic should cover every page in the guide. So pages are not in topics but the guide itself.
+Additionally a guide overview can be added to topics, so it can be found collected with similar content in different services. `[@tobeconfirmed](https://github.com/localgovdrupal/localgov_topics/issues/4) As guides contain a specific set of content the topic should cover every page in the guide. So pages are not in topics but the guide itself.`
