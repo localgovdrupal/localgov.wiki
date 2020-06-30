@@ -2,9 +2,10 @@ Sometimes we need to test a pull request that requires an installation with comp
 
 To install the project from scratch, we're running the following command
 
-composer create-project localgovdrupal/localgov-project MY_PROJECT --stability dev --no-cache
+`composer create-project localgovdrupal/localgov-project MY_PROJECT --stability dev --no-cache`
 
-This will pull down the localgovdrupal/localgov-project, read the composer.json, 
+This will pull down the localgovdrupal/localgov-project, read the composer.json,
+ 
 https://github.com/localgovdrupal/localgov_project/blob/master/composer.json
 
 then start to pull dependencies, such as this project, which then requires localgov_services
