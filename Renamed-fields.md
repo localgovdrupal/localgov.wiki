@@ -27,4 +27,8 @@ Note in addition to the above there was a service parent (hidden and automatical
 
 ## Topics
 
-The vocabulary `topics` becomes `localgov_topics`. Topic fields [have been rationalized](https://github.com/localgovdrupal/localgov_topics/issues/4) to `localgov_topics_classified` for pages that are put _into_ a topic. Fields that are used to surface those pages to be rationalised. 
+The vocabulary `topics` becomes `localgov_topics`. Topic fields [have been rationalized](https://github.com/localgovdrupal/localgov_topics/issues/4) to `localgov_topics_classified` for pages that are put _into_ a topic. Fields that are used to surface those pages to be rationalised.
+
+## Campaigns
+
+The `body` field has been removed and replaced with a `localgov_campaigns_summary` field that is only displayed on node teasers.
