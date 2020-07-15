@@ -8,11 +8,11 @@ For example, services might include "Council tax" or "Rubbish, recycling and str
 
 ## Services content types
 
-* Services have a **landing page**, _eg: Rubbish and Recycling_. This gives a high level overview, and links to some specific common actions _order a bin_ and other sublanding pages,
-* The **sublanding page** a second level of hierarchy, _eg: Garden Waste_. Contains a more specific collection of links to actions for the service: _order a garden waste bin_ and other information _what goes in your garden waste bin_.
-* The **pages** contain one specific action or information for the service and can be placed directly in one Landing Page or in one Sublanding page.
+* Services have a **Service Landing Page**, _eg: Rubbish and Recycling_. This is essentially a collection of links and gives a high level overview with links to specific common actions _eg: order a bin_ and links to service sublanding pages.
+* The **Service Sublanding Page** is a second level of hierarchy, _eg: Garden Waste_. providing a more specific collection of links to information or actions for the service _eg: what goes in your garden waste bin_.
+* The **Service Page** contains the content, usually one specific piece of information for the service or a starting point to take an action. A service page can be placed directly into one **Service Landing Page** or in one **Service Sublanding page**.
 
-The hierarchy is only ever two layers deep. Surfacing information in different ways can be done with **Topics** which are not related to the service, but cross-multiple services. Thus the pages providing an action or information are posted in topics, not services landing pages that present pages for that service.
+The hierarchy is only ever two layers deep. Surfacing related information in different ways can be done with **Topics** which are not only related to the specific service, but can tag content that falls under multiple services. 
 
 `@todo link to demosite services section - screenshot`
 
