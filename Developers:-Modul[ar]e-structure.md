@@ -5,4 +5,8 @@ To facilitate this there should be no hard dependencies between composer install
 
 ### Conditional content
 
+Use `\Drupal::service('config.installer')->installOptionalConfig();` in a `hook_modules_installed()` to explicitly import additional optional configuration.
+
 ### Reacting on creation of fields
+
+Both **Services** and **Directories** add configuration on the creation of fields. At present this is done by field name, it could be extended to field widget. This is done in the `hook_ENTITY_TYPE_insert()` and `hook_ENTITY_TYPE_delete()` where the ENTITY_TYPE is `field_config`. Example: `localgov_directories_field_config_insert()` and `localgov_services_navigation_field_config_insert()`.
