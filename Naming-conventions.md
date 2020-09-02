@@ -1,8 +1,10 @@
 ## Namespace prefix
 
+Modules or projects that are part of the distribution should start with "LocalGov ", for example "LocalGov Workflows". The human readable name should not include the work Drupal in the module name. 
+
 ### Content types, views, and modules 
 
-Prefix is always a descriptive name with `localgov_` prefix.
+The machine name prefix is always a descriptive name with `localgov_` prefix.
     
 ### Fields 
 
