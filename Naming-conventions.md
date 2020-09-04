@@ -8,7 +8,7 @@ For example:  "LocalGov Workflows".
 
 Not: "LocalGovDrupal Workflows"
 
-### Content types, views, and modules 
+### Content types, paragraphs, views, and modules 
 
 The machine name prefix is always a descriptive name with `localgov_` prefix.
     
