@@ -14,7 +14,7 @@ The machine name prefix is always a descriptive name with `localgov_` prefix.
     
 ### Fields 
 
-* New, and refactored, fields drop `field_` prefix.
+* Fields uses the `localgov_` prefix.
 * Fields with no shared storage `bundle` `_` `descriptive_name`,
 * Fields with shared storage `descriptive_name`
 
