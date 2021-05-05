@@ -1,4 +1,4 @@
-Following [the new Drupal version release policy](https://www.drupal.org/node/1015226#release-tags) LocalGov Drupal uses [Semantic Versioning](https://semver.org/)
+Following [the new Drupal version release policy](https://www.drupal.org/node/1015226#release-tags) LocalGov Drupal uses [Semantic Versioning](https://semver.org/).
 
 {major}.{minor}.{patch}
 * {major} => Full release with potentially breaking changes
