@@ -2,7 +2,7 @@ Sometimes we need to test a pull request that requires an installation with comp
 
 To install the project from scratch, we're running the following command
 
-`composer create-project localgovdrupal/localgov-project MY_PROJECT --stability dev --no-cache`
+```composer create-project localgovdrupal/localgov-project MY_PROJECT --stability dev --no-cache```
 
 This will pull down the localgovdrupal/localgov-project, read the composer.json,
  
@@ -14,7 +14,7 @@ This repository's composer.json then requires localgov_services
 
 https://github.com/localgovdrupal/localgov/blob/master/composer.json#L20
 
-`"localgovdrupal/localgov_services": "dev-master",`
+```"localgovdrupal/localgov_services": "dev-master",```
 
 Note that the branch is defined in each composer.json.
 
@@ -26,15 +26,15 @@ To do this we can creat branches on all repos in the dependency chain and test.
 
 For example, if I want to test that the changes on https://github.com/localgovdrupal/localgov_services/tree/feature/49-sitemap work with the full build, I can do the following.
 
-1. Make a branch with altered composer.json in the parent repository.
+## 1. Make a branch with altered composer.json in the parent repository.
 
 In this case, it is the installation profile that requires the localgov_services module. In the installation profile we create a branch of the same name feature/49-sitemap and make the changes to composer.json.
 
 In composer.json, when requiring localgov_services, we specify "dev-feature/49-sitemap" rather than "dev-master" as the branch to check out the desired branch.
 
- "localgovdrupal/localgov_services": "dev-feature/49-sitemap",
+```"localgovdrupal/localgov_services": "dev-feature/49-sitemap",```
 
-2. Do the same with the next repo up the chain.
+## 2. Repeat with the next repo up the chain.
 
 It is the root project that requires the installation profile, so we can do the same there.
 
