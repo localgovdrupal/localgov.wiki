@@ -5,7 +5,14 @@ Following [the new Drupal version release policy](https://www.drupal.org/node/10
 * {minor} => New features with non-breaking changes
 * {patch} => Bug fix
 
-Practically: All releases are made by first making a documented Merge Request from the master branch into the release branch, the result of which can be tagged. Minor releases may, major releases will, involve the product group.
+Practically: All releases are made by: 
+
+1. making a documented Merge Request from the master branch into the release branch
+2. receiving approval from at least one other contributor 
+3. merging the changes to the release branch
+4. tagging the release branch with the new release tag. 
+
+Minor releases may, major releases will, involve the discussion with the product group.
 
 Each module maintains their versions, including major.minor, independently of each other and the profile as appropriate depending on changes made to them.
 
