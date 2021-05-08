@@ -10,7 +10,7 @@ See the public LocalGov Drupal calendar for dates:
  
 https://calendar.google.com/calendar/embed?src=dnkea9ec90vrkdnrmlo1ng3dik%40group.calendar.google.com&ctz=Europe%2FLondon
 
-## Links
+## Useful links
 
 * Product Group meeting notes: https://drive.google.com/drive/folders/1khKcL12nTui-Sy2_2bH1evHEpSvZoSAF
 * Public road map: https://trello.com/b/6vuzkqZa/localgov-drupal-public-roadmap
