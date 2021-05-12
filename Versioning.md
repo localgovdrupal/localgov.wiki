@@ -9,7 +9,7 @@ Following [the new Drupal version release policy](https://www.drupal.org/node/10
 
 Practically speaking, all releases are made by: 
 
-1. making a documented Merge Request from the master branch into the release branch
+1. making a documented Merge Request from the main development branch (1.x, 2.x...) into the relevant release branch
 2. receiving approval from at least one other contributor from another organisation
 3. merging the approved changes to the release branch
 4. tagging the release branch with the new release tag
