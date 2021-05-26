@@ -9,10 +9,16 @@ Following [the new Drupal version release policy](https://www.drupal.org/node/10
 
 Practically speaking, all releases are made by: 
 
-1. making a documented Merge Request from the main development branch (1.x, 2.x...) into the relevant release branch
+1. making a documented Merge Request from the main development branch (1.x, 2.x...) into the relevant release branch 
 2. receiving approval from at least one other contributor from another organisation
 3. merging the approved changes to the release branch
 4. tagging the release branch with the new release tag
+
+## Release branch naming
+
+We name release branches in line with the main branch to which they pertain. 
+For a 1.x branch, the release branch will be called release-1.x. 
+For a 2.x branch, the release branch will be called release-2.x. 
 
 ## Communications around a release
 
