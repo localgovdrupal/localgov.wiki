@@ -78,15 +78,8 @@ lando rebuild
   ]
 }
 ```
-Note, to create a launch,json, click on the bug/triangle icon in the left navigation bar, then on the setting cog next to 'Listen for XDebug'.
+Note, to create a launch.json, click on the bug/triangle icon in the left navigation bar, then on the setting cog next to 'Listen for XDebug'.
 
 Once created, you should be able to click the 'play' button tio the left of 'Listen for XDebug' to start debugging.
 
-
-
-
-
-
-
-
-For background, see https://docs.lando.dev/guides/lando-with-vscode.html
+For more background, see https://docs.lando.dev/guides/lando-with-vscode.html
