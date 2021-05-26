@@ -17,8 +17,9 @@ Practically speaking, all releases are made by:
 ## Release branch naming
 
 We name release branches in line with the main branch to which they pertain. 
-For a 1.x branch, the release branch will be called release-1.x. 
-For a 2.x branch, the release branch will be called release-2.x. 
+
+* For a 1.x branch, the release branch will be called release-1.x
+* For a 2.x branch, the release branch will be called release-2.x
 
 ## Communications around a release
 
