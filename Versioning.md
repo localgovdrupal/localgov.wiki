@@ -25,3 +25,18 @@ Each project or module maintains its own version number, including major and min
 When code is accepted into the profile, and so used in production, even when still in 'beta' or development, straight Semantic Versioning will be used without pre-release identifiers, so production sites can manage their updates using composer correctly.
 
 See also https://github.com/localgovdrupal/localgov/wiki/Testing-branches-and-PRs
+
+## Drupal 8 and Drupal 9 releases
+
+The localgov_project and localgov_profile projects have two main branches:
+
+ - 1.x branch that continues to support Drupal 8
+ - 2.x branch that support Drupal 9
+
+There is now a 2.0.0 release at https://github.com/localgovdrupal/localgov/releases/tag/2.0.0 and https://github.com/localgovdrupal/localgov_project/releases/tag/2.0.0. Running the composer install will default to Drupal 9.
+
+Some projects will support both Drupal 8 and Drupal 9 on their main 1.x branch. For example https://github.com/localgovdrupal/localgov_alert_banner
+
+Other projects required different dependencies and patches to support Drupal 9, and have a 2.x branch that supports Drupal 9 and a 1.x branch that supports Drupal 8. For example https://github.com/localgovdrupal/localgov_events/tree/2.x for Drupal 9 and https://github.com/localgovdrupal/localgov_events/tree/1.x for Drupal 8.
+
+
