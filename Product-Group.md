@@ -12,6 +12,7 @@ https://calendar.google.com/calendar/embed?src=dnkea9ec90vrkdnrmlo1ng3dik%40grou
 
 ## Useful links
 
+* Project files in Google Drive: https://drive.google.com/drive/folders/1QdhxzumldUPe262blZ9SRqjadHXrpDZH
 * Product Group meeting notes: https://drive.google.com/drive/folders/1khKcL12nTui-Sy2_2bH1evHEpSvZoSAF
 * Public road map: https://trello.com/b/6vuzkqZa/localgov-drupal-public-roadmap
 * Documentation: https://localgovdrupal.org/
