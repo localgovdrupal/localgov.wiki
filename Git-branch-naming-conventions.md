@@ -15,7 +15,7 @@ For example:
 
 He created this branch:
 ```
-/feature/2.x/30-default-documentation
+feature/2.x/30-default-documentation
 ```
 This means that other developers can quickly see that this is a branch that:
 
