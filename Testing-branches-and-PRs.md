@@ -41,6 +41,21 @@ It is the root project that requires the installation profile, so we can do the 
 Create a branch with the same name, feature/49-sitemap.
 Change the composer.json to require the feature/49-sitemap branch of the installation profile.
 
+## Testing 2.x branch
+
+If you want to run the composer install from the project root to pull in the latest head of the 2.x branch of the  "localgovdrupal/localgov" profile, the pattern is slightly different. 
+
+We can edit the composer.json to read as follows: 
+
+```
+"require": {
+    ...
+    "localgovdrupal/localgov": "2.x-dev"
+},
+```
+This will require the head of the 2.x branch of https://github.com/localgovdrupal/localgov/tree/2.x
+
+For branches that look like version numbers, composer flips the -dev around.
 
 
 
