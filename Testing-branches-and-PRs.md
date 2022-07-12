@@ -4,7 +4,7 @@ To install the project from scratch, we'll assume we're following the suggested 
 
 ### Lando 
 
-We'll also assume we're using Lando, so it is recommended to us composer inside lando for consistency of composer and php versions and modules.
+We'll assume we're using Lando, so it is recommended to us composer inside lando for consistency of composer and php versions and modules.
 
 ```
 lando composer require "localgovdrupal/localgov_directories:dev-feature/2.x/149-new-directory-page as 2.x-dev" -W
