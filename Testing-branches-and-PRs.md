@@ -2,6 +2,15 @@ Sometimes we need to test a pull request that requires an installation with comp
 
 To install the project from scratch, we'll assume we're following the suggested steps at https://github.com/localgovdrupal/localgov/blob/2.x/README.md#installing-localgov-drupal-locally-with-composer
 
+### Lando 
+
+We'll also assume we're using Lando, so it is recommended to us composer inside lando for consistency of composer and php versions and modules.
+
+```
+lando composer require "localgovdrupal/localgov_directories:dev-feature/2.x/149-new-directory-page as 2.x-dev" -W
+```
+
+If not using Lando, just drop the `lando` command to use composer directly on the host.
 
 ##  Branches
 
