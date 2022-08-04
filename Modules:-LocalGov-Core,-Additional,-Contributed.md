@@ -9,4 +9,4 @@ LocalGov Drupal is made up with a [modular structure](https://github.com/localgo
 
 | Module | Repository | Description |
 |---|---|---|
-| Sitewide Search Solr | localgovdrupal/localgov_search_solr | A drop-in starter configuration for a solr backend to replace the Database Search API backend for (Sitewide Search)[localgovdrupal/localgov_search] |
+| Sitewide Search Solr | localgovdrupal/localgov_search_solr | A drop-in starter configuration for a solr backend to replace the Database Search API backend for (Sitewide Search)[https://github.com/localgovdrupal/localgov_search] |
