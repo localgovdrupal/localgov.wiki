@@ -1,0 +1,12 @@
+LocalGov Drupal is made up with a [modular structure](https://github.com/localgovdrupal/localgov/wiki/Developers:-Modul%5Bar%5De-structure) so you can use what is needed. The [profile](https://github.com/localgovdrupal/localgov) includes [a set of modules](https://github.com/localgovdrupal/localgov/blob/2.x/composer.json#L23) of which only [some are enabled by default](https://github.com/localgovdrupal/localgov/blob/2.x/localgov.info.yml#L40). As it's grown in addition to these modules more have been developed for particular use cases.
+
+## Profile modules
+
+[List of modules are here](https://docs.localgovdrupal.org/devs/general/custom-modules.html).
+@todo move that table here? Correct it, or drop the required column?
+
+## Contrib modules
+
+| Module | Repository | Description |
+|---|---|---|
+| Sitewide Search Solr | localgovdrupal/localgov_search_solr | A drop-in starter configuration for a solr backend to replace the Database Search API backend for (Sitewide Search)[localgovdrupal/localgov_search] |
