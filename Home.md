@@ -1,1 +1,1 @@
-Welcome to the localgov wiki!
+Welcome to the LocalGov Drupal wiki!
