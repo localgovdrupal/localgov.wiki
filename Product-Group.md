@@ -1,6 +1,6 @@
 The Product Group is a group of representatives from all organisations involved, expected to include product managers from councils and technical developers from the Technical Group, representing the collective stakeholders to guide the direction of the LocalGov Drupal product.
 
-This page is to serve as an index lf quick links to useful documents and resources for the Product Group. It might move somewhere else in dude course. 
+This page is to serve as an index lf quick links to useful documents and resources for the Product Group. It might move somewhere else in due course. 
 
 ## Meetings
 
@@ -15,6 +15,6 @@ https://calendar.google.com/calendar/embed?src=dnkea9ec90vrkdnrmlo1ng3dik%40grou
 * Project files in Google Drive: https://drive.google.com/drive/folders/1QdhxzumldUPe262blZ9SRqjadHXrpDZH
 * Product Group meeting notes: https://drive.google.com/drive/folders/1khKcL12nTui-Sy2_2bH1evHEpSvZoSAF
 * Public road map: https://trello.com/b/6vuzkqZa/localgov-drupal-public-roadmap
-* Documentation: https://localgovdrupal.org/
+* Documentation: https://localgovdrupal.org/docs
 * Blogs: https://localgovdrupal.org/blog/
 
