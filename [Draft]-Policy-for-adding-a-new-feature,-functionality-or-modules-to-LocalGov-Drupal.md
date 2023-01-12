@@ -6,8 +6,8 @@ Additionally, the installation profile can enable such features on a default ins
 
 For any request, we need to assess whether we should include the new module module or feature 
 
-a) in the localgov profile codebase (i.e. make it a dependency in the profile composer.json)
-b) as installed by default (i.e. add it to the .info.yml file such that it is installed by default on a fresh installation).
+* in the localgov profile codebase (i.e. make it a dependency in the profile composer.json)
+* as installed by default (i.e. add it to the .info.yml file such that it is installed by default on a fresh installation).
 
 Considerations: 
 
