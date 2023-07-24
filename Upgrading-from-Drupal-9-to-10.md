@@ -1,0 +1,37 @@
+The Drupal 8 to 9 upgrade involves moving from LocalGov version 2.x to 3.x.
+
+If you're using LocalGov Drupal without many modifications then upgrading should be as easy. If you've lots of contrib modules or custom code in modules or themes then upgrading the LocalGov part of the site should be straightforward, but you'll need to go check that all your additional code supports Drupal 10 before you can upgrade. 
+
+The [Upgrade Status](https://www.drupal.org/project/upgrade_status) module will help determine what needs to be done before you can upgrade to Drupal 10.
+
+## Preparing your Drupal 9 site
+
+Before you can upgrade to Drupal 10 you'll need to uninstall any modules that have been removed from Drupal core or install the contrib versions of these. The two modules used by LocalGov Drupal that are being remove are CKEditor and Quick Edit.
+
+CKEditor 4 has been replaced by CKEditor 5. To prepare your site you should enable the CKEditor 5 module, migrate any text formats using CKEditor and then uninstall CKEditor 4. For more information see <https://www.drupal.org/node/3223395#s-how-to-upgrade-fromckeditor-4-to-ckeditor-5>
+
+Quick Edit should be uninstalled. If you use this functionality there's a [Quick Edit contrib module](https://www.drupal.org/project/quickedit) you can install in it's place.
+
+**Upgrade to the latest version of LocalGov Drupal 2 and ensure the localgov_geo_update module has been enabled.** As part of the upgrade LocalGov Geo entities are migrated to Geo Entity entities. To do this you'll need to be running the latest version of LocalGov Drupal 2. When updating the localgov_geo_update module should be enabled, but it's a good idea to confirm this.
+
+```shell
+composer update localgovdrupal/* --update-with-dependencies
+drush updatedb
+drush cr
+drush en localgov_geo_update
+drush cr
+```
+
+## Basic upgrade to Drupal 10 and LocalGov Drupal 3
+
+The basic steps to upgrading to Drupal 10 involve installing the required LocalGov 3 and Drupal 10 packages using Composer and then running the Drupal database upgrades.
+
+This will go something like:
+
+```shell
+composer require localgovdrupal/localgov:^3.0@alpha --update-with-dependencies --no-update
+composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
+composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
+composer update
+drush updatedb
+```
