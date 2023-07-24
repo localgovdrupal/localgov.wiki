@@ -1,4 +1,4 @@
-The Drupal 8 to 9 upgrade involves moving from LocalGov version 2.x to 3.x.
+The Drupal 9 to 10 upgrade involves moving from LocalGov version 2.x to 3.x.
 
 If you're using LocalGov Drupal without many modifications then upgrading should be as easy. If you've lots of contrib modules or custom code in modules or themes then upgrading the LocalGov part of the site should be straightforward, but you'll need to go check that all your additional code supports Drupal 10 before you can upgrade. 
 
