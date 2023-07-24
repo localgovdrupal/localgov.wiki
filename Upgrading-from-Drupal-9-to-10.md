@@ -35,3 +35,5 @@ composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-upd
 composer update
 drush updatedb
 ```
+
+If you have the config_inspector module installed you can either remove this  with `composer remove drupal/config_inspector` (it's been removed in LocalGov Drupal 3) or upgrade to version 2 with `composer require drupal/config_inspector:^2.0`.
