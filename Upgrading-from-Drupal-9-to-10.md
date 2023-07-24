@@ -12,7 +12,9 @@ CKEditor 4 has been replaced by CKEditor 5. To prepare your site you should enab
 
 Quick Edit should be uninstalled. If you use this functionality there's a [Quick Edit contrib module](https://www.drupal.org/project/quickedit) you can install in it's place.
 
-**Upgrade to the latest version of LocalGov Drupal 2 and ensure the localgov_geo_update module has been enabled.** As part of the upgrade LocalGov Geo entities are migrated to Geo Entity entities. To do this you'll need to be running the latest version of LocalGov Drupal 2. When updating the localgov_geo_update module should be enabled, but it's a good idea to confirm this.
+### Upgrade to the latest version of LocalGov Drupal 2 and ensure the localgov_geo_update module has been enabled
+
+As part of the upgrade LocalGov Geo entities are migrated to Geo Entity entities. To do this you'll need to be running the latest version of LocalGov Drupal 2. When updating the localgov_geo_update module should be enabled, but it's a good idea to confirm this.
 
 ```shell
 composer update localgovdrupal/* --update-with-dependencies
