@@ -17,7 +17,7 @@ Quick Edit should be uninstalled. If you use this functionality there's a [Quick
 As part of the upgrade LocalGov Geo entities are migrated to Geo Entity entities. To do this you'll need to be running the latest version of LocalGov Drupal 2. When updating the localgov_geo_update module should be enabled, but it's a good idea to confirm this.
 
 ```shell
-composer update localgovdrupal/* --update-with-dependencies
+composer update localgovdrupal/* --with-dependencies
 drush updatedb
 drush cr
 drush en localgov_geo_update
