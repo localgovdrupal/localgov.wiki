@@ -12,3 +12,5 @@ LocalGov Drupal is made up with a [modular structure](https://github.com/localgo
 | Sitewide Search Solr | [localgovdrupal/localgov_search_solr](https://github.com/localgovdrupal/localgov_search_solr) | A drop-in starter configuration for a solr backend to replace the Database Search API backend for [Sitewide Search](https://github.com/localgovdrupal/localgov_search) |
 | ModernGov | [localgovdrupal/localgov_moderngov](https://github.com/localgovdrupal/localgov_moderngov) | Template for integration with ModernGov |
 | LocalGov Blogs | [localgovdrupal/localgov_blogs](https://github.com/localgovdrupal/localgov_blogs) | Blog post content type and listing page for LocalGov Drupal. |
+| LocalGov Outpost | [localgovdrupal/localgov_outpost](https://github.com/localgovdrupal/localgov_outpost) | Integration with Outpost directory service. |
+| Localgov CQC | [localgovdrupal/localgov_cqc](https://github.com/localgovdrupal/localgov_cqc) | Integration with Care Quality Commission widget. |
