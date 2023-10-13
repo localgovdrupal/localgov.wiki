@@ -24,7 +24,7 @@ drush en localgov_geo_update
 drush cr
 ```
 
-## Basic upgrade to Drupal 10 and LocalGov Drupal 3
+## Basic upgrade to Drupal 10 for LocalGov Drupal
 
 The basic steps to upgrading to Drupal 10 involve installing the required LocalGov 3 and Drupal 10 packages using Composer and then running the Drupal database upgrades.
 
@@ -39,3 +39,41 @@ drush updatedb
 ```
 
 If you have the config_inspector module installed you can either remove this  with `composer remove drupal/config_inspector` (it's been removed in LocalGov Drupal 3) or upgrade to version 2 with `composer require drupal/config_inspector:^2.0`.
+
+## Basic upgrade to Drupal 10 for LocalGov Microsites
+
+The basic steps to upgrading to Drupal 10 involve updating the site's `composer.json` so it has the correct repository settings, installing the required LocalGov Microsites 3 and Drupal 10 packages using Composer and then running the Drupal database upgrades.
+
+The `repository` section of the site's `composer.json` file should look like:
+
+```json
+    "repositories": {
+        "drupal": {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8",
+            "exclude": ["drupal/domain_group", "drupal/group_permissions"]
+        },
+        "drupal/domain_group": {
+            "type": "vcs",
+            "url": "https://git.drupalcode.org/project/domain_group.git"
+        },
+        "drupal/group_permissions": {
+          "type": "vcs",
+          "url": "https://git.drupalcode.org/project/group_permissions.git"
+        }
+    },
+```
+
+Some older sites will have a different entry for `drupal/domain_group`.
+
+For an example see the project's composer file: <https://github.com/localgovdrupal/localgov_microsites_project/blob/3.x/composer.json>
+
+The rest of the upgrade will go something like:
+
+```shell
+composer require localgovdrupal/localgov_microsites:^3.0@alpha --update-with-dependencies --no-update
+composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
+composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
+composer update
+drush updatedb
+```
