@@ -35,10 +35,12 @@ composer require localgovdrupal/localgov:^3.0@alpha --update-with-dependencies -
 composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
 composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
 composer update
+composer require drupal/geofield_map
 drush updatedb
 ```
-
 If you have the config_inspector module installed you can either remove this  with `composer remove drupal/config_inspector` (it's been removed in LocalGov Drupal 3) or upgrade to version 2 with `composer require drupal/config_inspector:^2.0`.
+
+[You can update your Location (Geo) form configuration to remove the dependency on Geofield Map](https://github.com/localgovdrupal/localgov/wiki/Upgrading-from-Drupal-9-to-10). This is the default for new installs, and is why Geofield Map is no longer an included dependency.
 
 ## Basic upgrade to Drupal 10 for LocalGov Microsites
 
