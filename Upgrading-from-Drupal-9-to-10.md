@@ -24,6 +24,12 @@ drush en localgov_geo_update
 drush cr
 ```
 
+If you have the config_inspector module installed you can either remove this  with `composer remove drupal/config_inspector` (it's been removed in LocalGov Drupal 3) or upgrade to version 2 with 
+
+```shell
+composer require drupal/config_inspector:^2.0`.
+```
+
 ## Basic upgrade to Drupal 10 for LocalGov Drupal
 
 The basic steps to upgrading to Drupal 10 involve installing the required LocalGov 3 and Drupal 10 packages using Composer and then running the Drupal database upgrades.
@@ -38,7 +44,6 @@ composer update
 composer require drupal/geofield_map
 drush updatedb
 ```
-If you have the config_inspector module installed you can either remove this  with `composer remove drupal/config_inspector` (it's been removed in LocalGov Drupal 3) or upgrade to version 2 with `composer require drupal/config_inspector:^2.0`.
 
 [You can update your Location (Geo) form configuration to remove the dependency on Geofield Map](https://github.com/localgovdrupal/localgov/wiki/Upgrading-from-Drupal-9-to-10). This is the default for new installs, and is why Geofield Map is no longer an included dependency.
 
