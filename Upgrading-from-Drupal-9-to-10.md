@@ -1,8 +1,25 @@
-The Drupal 9 to 10 upgrade involves moving from LocalGov version 2.x to 3.x.
+The Drupal 9 to 10 upgrade involves moving from LocalGov Drupal version 2.x to 3.x.
 
-If you're using LocalGov Drupal without many modifications then upgrading should be as easy. If you've lots of contrib modules or custom code in modules or themes then upgrading the LocalGov part of the site should be straightforward, but you'll need to go check that all your additional code supports Drupal 10 before you can upgrade. 
+If you're using LocalGov Drupal without many modifications then upgrading should be as easy. If you've lots of additional contrib modules and/or custom code in modules or themes, then upgrading the LocalGov part of the site should be straightforward, but you'll need to go check that all your additional code supports Drupal 10 before you can upgrade. 
+
+## Upgrade Status
 
 The [Upgrade Status](https://www.drupal.org/project/upgrade_status) module will help determine what needs to be done before you can upgrade to Drupal 10.
+
+Before installing Upgrade Status, you might need to update the phpstan packages to supported versions. 
+
+```shell
+composer require mglaman/phpstan-drupal:^1.0 phpstan/phpstan:^1.0 phpstan/phpstan-deprecation-rules:^1.0 --dev
+```
+
+Then install upgrade status. 
+
+```shell
+composer require 'drupal/upgrade_status:^4.0'
+```
+
+
+
 
 ## Preparing your Drupal 9 site
 
