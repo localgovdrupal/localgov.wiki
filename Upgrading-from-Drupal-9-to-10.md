@@ -41,6 +41,8 @@ drush en localgov_geo_update
 drush cr
 ```
 
+Pleas also see release notes for localgov_geo https://github.com/localgovdrupal/localgov_geo/releases/tag/2.0.0
+
 If you have the config_inspector module installed you can either remove this  with `composer remove drupal/config_inspector` (it's been removed in LocalGov Drupal 3) or upgrade to version 2 with 
 
 ```shell
