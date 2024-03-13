@@ -46,7 +46,7 @@ Pleas also see release notes for localgov_geo https://github.com/localgovdrupal/
 If you have the config_inspector module installed you can either remove this  with `composer remove drupal/config_inspector` (it's been removed in LocalGov Drupal 3) or upgrade to version 2 with 
 
 ```shell
-composer require drupal/config_inspector:^2.0`.
+composer require drupal/config_inspector:^2.0
 ```
 
 ## Basic upgrade to Drupal 10 for LocalGov Drupal
