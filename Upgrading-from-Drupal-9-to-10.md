@@ -68,9 +68,11 @@ drush updatedb
 
 ## Basic upgrade to Drupal 10 for LocalGov Microsites
 
-### 0. Check you are using PHP 8.2+ and update composer version.
+### 0. Check you are using PHP 8.2
 
-If using the stock .lando.dist.yml, edit that file to specify PHP 8.2
+Make sure you are running PHP 8.2 before starting the upgrade. 
+
+If using the stock .lando.dist.yml from the localgov_microsites_project, you might need edit that file to specify PHP 8.2:
 
 ```
 config:
@@ -79,7 +81,32 @@ config:
   php: '8.2'
 ```
 
+It is also important to make sure to tell Lando to use the system composer, rather than that supplied in vendor.
+
+Under the tooling section of .lando.dist.yml or .lando.yml:
+
+```
+tooling:
+  composer:
+    service: appserver
+    cmd: /usr/local/bin/composer
+```
+
+Then do a lando rebuild.
+
+```
+lando rebuild
+```
+
+Note: If using lando, you can shell into the lando docker container to make sure to run with the correct php and composer versions;
+
+```
+lando ssh
+```
+The rest of the commands below assume you are inside the docker container, or on your local system running the website.
+
 ### 1. update all LocalGov Drupal packages: 
+
 ```
 composer update localgovdrupal/* --with-dependencies
 drush updb 
