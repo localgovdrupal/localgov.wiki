@@ -159,11 +159,23 @@ For an example see the project's composer file: <https://github.com/localgovdrup
 ### 5. Update codebase with composer.
 
 ```shell
-/usr/local/bin/composer require localgovdrupal/localgov_microsites:^3.0@alpha --update-with-dependencies --no-update
-/usr/local/bin/composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
-/usr/local/bin/composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
-/usr/local/bin/composer require drush/drush:^12 --update-with-dependencies
-/usr/local/bin/composer require 'drupal/geocoder:^4.23'--update-with-dependencies
-/usr/local/bin/composer update
+composer require localgovdrupal/localgov_microsites:^3.0@alpha --update-with-dependencies --no-update
+composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
+composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
+composer require drush/drush:^12 --update-with-dependencies
+composer require 'drupal/geocoder:^4.23'--update-with-dependencies
+composer update
 drush updatedb
+```
+
+Note: if using lando, and you have composer errors with the above shelled into the docker container, you might be better running the composer commands from the host machine with:
+
+```shell
+lando composer require localgovdrupal/localgov_microsites:^3.0@alpha --update-with-dependencies --no-update
+lando composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
+lando composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
+lando composer require drush/drush:^12 --update-with-dependencies
+lando composer require 'drupal/geocoder:^4.23'--update-with-dependencies
+lando composer update
+lando drush updatedb
 ```
