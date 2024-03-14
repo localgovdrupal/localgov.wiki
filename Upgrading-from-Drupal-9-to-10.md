@@ -163,7 +163,7 @@ composer require localgovdrupal/localgov_microsites:^3.0@alpha --update-with-dep
 composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
 composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
 composer require drush/drush:^12 --update-with-dependencies --no-update
-composer require 'drupal/geocoder:^4.23'--update-with-dependencies --no-update
+composer require 'drupal/geocoder:^4.23' --update-with-dependencies --no-update
 composer update
 drush updatedb
 ```
@@ -175,7 +175,7 @@ lando composer require localgovdrupal/localgov_microsites:^3.0@alpha --update-wi
 lando composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
 lando composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
 lando composer require drush/drush:^12 --update-with-dependencies --no-update
-lando composer require 'drupal/geocoder:^4.23'--update-with-dependencies --no-update
+lando composer require 'drupal/geocoder:^4.23' --update-with-dependencies --no-update
 lando composer update
 lando drush updatedb
 ```
