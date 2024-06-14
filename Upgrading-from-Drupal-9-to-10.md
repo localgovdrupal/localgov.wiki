@@ -57,8 +57,8 @@ This will go something like:
 
 ```shell
 composer require localgovdrupal/localgov:^3.0@alpha --update-with-dependencies --no-update
-composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
-composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
+composer require drupal/core-recommended:^10.2 drupal/core-composer-scaffold:^10.2 drupal/core-project-message:^10.2 --update-with-dependencies --no-update
+composer require drupal/core-dev:^10.2 --dev --update-with-dependencies --no-update
 composer update
 composer require drupal/geofield_map
 drush updatedb
@@ -160,8 +160,8 @@ For an example see the project's composer file: <https://github.com/localgovdrup
 
 ```shell
 composer require localgovdrupal/localgov_microsites:^3.0@alpha --update-with-dependencies --no-update
-composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
-composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
+composer require drupal/core-recommended:^10.2 drupal/core-composer-scaffold:^10.2 drupal/core-project-message:^10.2 --update-with-dependencies --no-update
+composer require drupal/core-dev:^10.2 --dev --update-with-dependencies --no-update
 composer require drush/drush:^12 --update-with-dependencies --no-update
 composer require 'drupal/geocoder:^4.23' --update-with-dependencies --no-update
 composer update
@@ -172,8 +172,8 @@ Note: if using lando, and you have composer errors with the above shelled into t
 
 ```shell
 lando composer require localgovdrupal/localgov_microsites:^3.0@alpha --update-with-dependencies --no-update
-lando composer require drupal/core-recommended:^10.1 drupal/core-composer-scaffold:^10.1 drupal/core-project-message:^10.1 --update-with-dependencies --no-update
-lando composer require drupal/core-dev:^10.1 --dev --update-with-dependencies --no-update
+lando composer require drupal/core-recommended:^10.2 drupal/core-composer-scaffold:^10.2 drupal/core-project-message:^10.2 --update-with-dependencies --no-update
+lando composer require drupal/core-dev:^10.2 --dev --update-with-dependencies --no-update
 lando composer require drush/drush:^12 --update-with-dependencies --no-update
 lando composer require 'drupal/geocoder:^4.23' --update-with-dependencies --no-update
 lando composer update
