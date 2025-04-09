@@ -33,4 +33,17 @@ composer require localgovdrupal/localgov:^3.2@alpha --update-with-dependencies -
 composer require drupal/core-recommended:^11.0 drupal/core-composer-scaffold:^11.0  drupal/core-project-message:^11.0 --update-with-dependencies --no-update
 composer require drupal/core-dev:^11.0 brianium/paratest:^7.3 --dev --update-with-dependencies --no-update
 composer update
+drush updb
+drush cr
+drush cex
 ```
+
+## Example upgrade for a more complex site
+
+* Install all required updates (`composer update`)
+* Install the Upgrade Status module and check the report at /admin/reports/upgrade-status
+* Ensure you're running PHP 8.3+ and a compatible database servers (e.g. MariaDB 10.6+)
+* Upgrade Drush to version 13 (`composer require drush/drush:^13`)
+* Update all custom modules and themes to ensure they support Drupal 11
+* Update any modules that have a Drupal 11 release but weren't upgraded earlier due to composer restrictions (e.g. `composer require drupal/google_tag:^2.0`)
+* Once there are only warnings for the Content Lock and Image Widget Crop modules and the LocalGov Drupal profile the site should be ready for the basic upgrade instructions given above
