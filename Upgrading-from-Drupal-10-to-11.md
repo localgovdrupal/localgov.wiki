@@ -37,6 +37,8 @@ drush updb
 drush cr
 drush cex
 ```
+## PHP 8.4 support
+While the LocalGov Drupal modules are compatible with PHP 8.4, there are still numerous contrib modules that do not have PHP 8.4 support. Therefore, we do not recommend running LocalGov Drupal with PHP 8.4 at this time.
 
 ## Example upgrade for a more complex site
 
