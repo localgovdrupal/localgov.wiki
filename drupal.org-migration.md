@@ -9,9 +9,10 @@ Background
 + any other FAQs
 
 How to move instructions
-4. Dev workflow - test and what to check (x, y and z)
-5. How to update your composer.json (cover core, contrib and dependencies).
-6. Where issue queues will be
+1. 4. Dev workflow - test and what to check (x, y and z)
+1. 5. How to update your composer.json (cover core, contrib and dependencies).
+1. 6. Where issue queues will be
 
 Help
-6. Where to get help
+
+1. 6. Where to get help
