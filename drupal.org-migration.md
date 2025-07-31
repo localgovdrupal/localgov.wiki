@@ -1,4 +1,4 @@
-We are moving all projects to drupal.org 
+We will be moving all projects to drupal.org 
 
 Things we want to document: 
 
@@ -19,7 +19,10 @@ How to move instructions
 
 For LocalGov core distribution:
 
-Update X in root composer.json to require localgov_project from drupal.org
+Update in root composer.json to require localgov from drupal.org
+
+localgovdrupal/localgov
+localgovdrupal/localgov_search_solr
 
 For contrib modules listed in composer.json
 
@@ -31,6 +34,8 @@ localgovdrupal/localgov_search_solr
 ? composer remove localgovdrupal/localgov_module
 composer require drupal/localgov_module 
 
+Will composer.lock complain if composer.json is edited instead of using commands?
+
 Update references in patches
 
 e.g. "localgovdrupal/localgov_directories" becomes "drupal/localgov_directories"
@@ -40,3 +45,5 @@ e.g. "localgovdrupal/localgov_directories" becomes "drupal/localgov_directories"
 Help
 
 1. 6. Where to get help
+
+
