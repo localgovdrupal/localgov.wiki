@@ -15,6 +15,8 @@ How to move instructions
 
 1. 5. How to update your composer.json (cover core, contrib and dependencies).
 
+? Run a prepared script that 'find / replace' below
+
 For LocalGov core distribution:
 
 Update X in root composer.json to require localgov_project from drupal.org
