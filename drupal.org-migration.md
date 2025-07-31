@@ -10,7 +10,29 @@ Background
 
 How to move instructions
 1. 4. Dev workflow - test and what to check (x, y and z)
+
+? Special treatment for: Github diffs patches
+
 1. 5. How to update your composer.json (cover core, contrib and dependencies).
+
+For LocalGov core distribution:
+
+Update X in root composer.json to require localgov_project from drupal.org
+
+For contrib modules listed in composer.json
+
+e.g.
+
+localgovdrupal/localgov
+localgovdrupal/localgov_search_solr
+
+? composer remove localgovdrupal/localgov_module
+composer require drupal/localgov_module 
+
+Update references in patches
+
+e.g. "localgovdrupal/localgov_directories" becomes "drupal/localgov_directories"
+
 1. 6. Where issue queues will be
 
 Help
