@@ -23,6 +23,12 @@ And run composer update.
 
 `composer update -W`
 
+### Exception
+
+localgov_os_places_geocoder_provider (suggested as an optional package by localgov_geo) is not a Drupal module so remains on Github.com therefore it retains the localgovdrupal/ namespace and should not be changed to drupal/ thus:
+
+        "localgovdrupal/localgov_os_places_geocoder_provider": "1.x-dev"
+
 ## New releases
 
 New releases will now only be made on [drupal.org](http://drupal.org/).
