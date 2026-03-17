@@ -29,16 +29,15 @@ If there are any other errors and warnings then these need to be solved before c
 To upgrade your site you will be using Composer to update some of the required packages for Drupal 11 support and then updating everything.
 
 ```sh
-composer require localgovdrupal/localgov:^3.2@alpha --update-with-dependencies --no-update
-composer require drupal/core-recommended:^11.0 drupal/core-composer-scaffold:^11.0  drupal/core-project-message:^11.0 --update-with-dependencies --no-update
-composer require drupal/core-dev:^11.0 brianium/paratest:^7.3 --dev --update-with-dependencies --no-update
+composer require drupal/localgov:^4.0.0-beta2 --update-with-dependencies --no-update
+composer require drupal/core-recommended:^11.3 drupal/core-composer-scaffold:^11.3  drupal/core-project-message:^11.3 --update-with-dependencies --no-update
+composer require drupal/core-dev:^11.3 brianium/paratest:^7.3 --dev --update-with-dependencies --no-update
+composer require 'drupal/gin:^5.0' --no-update
 composer update
 drush updb
 drush cr
 drush cex
 ```
-## PHP 8.4 support
-While the LocalGov Drupal modules are compatible with PHP 8.4, there are still numerous contrib modules that do not have PHP 8.4 support. Therefore, we do not recommend running LocalGov Drupal with PHP 8.4 at this time.
 
 ## Example upgrade for a more complex site
 
