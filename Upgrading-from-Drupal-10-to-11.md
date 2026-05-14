@@ -1,4 +1,4 @@
-**Drupal 11 support is currently an alpha release so these instructions are for testing purposes only. We encourage people to test out the upgrade process and report back how they found it, but it's not ready for production yet.**
+**Drupal 11 is recently supported for LocalGov CMS sites (not yet for LocalGov Microsites sites). We encourage people to test out the upgrade process and report back how they found it.**
 
 LocalGov Drupal supports Drupal 11 from release 4.0. We're still working on [Drupal 11 support for Microsites](https://github.com/localgovdrupal/localgov_microsites/issues/481).
 
