@@ -48,3 +48,34 @@ drush cex
 * Update all custom modules and themes to ensure they support Drupal 11
 * Update any modules that have a Drupal 11 release but weren't upgraded earlier due to composer restrictions (e.g. `composer require drupal/google_tag:^2.0`)
 * Once there are only warnings for the Content Lock and Image Widget Crop modules and the LocalGov Drupal profile the site should be ready for the basic upgrade instructions given above
+
+## Microsites upgrade from Drupal 10 to Drupal 11.
+
+### Upgrade Status
+
+The [Upgrade Status](https://www.drupal.org/project/upgrade_status) module will help determine what needs to be done before you can upgrade to Drupal 11.
+
+```sh
+composer require 'drupal/upgrade_status:^4.0'
+drush en upgrade_status
+drush cr
+```
+
+Then visit /admin/reports/upgrade-status to check the status of the site.
+
+Important: you will need a minimum of PHP 8.3 and MariaDB 10.6 or equivalent.
+
+### Module compatibility: 
+
+To be removed: 
+
+ - variationchace. This was moved into Drupal core in 10.2. https://www.drupal.org/project/variationcache
+
+Incompatible modules: 
+
+ - date_recurr - this will be upgraded and can be ignored.
+ - localgov_microsites - this will be upgraded and can be ignored. 
+
+
+
+
