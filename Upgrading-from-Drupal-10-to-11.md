@@ -76,6 +76,22 @@ Incompatible modules:
  - date_recurr - this will be upgraded and can be ignored.
  - localgov_microsites - this will be upgraded and can be ignored. 
 
+To upgrade your site you will be using Composer to update some of the required packages for Drupal 11 support and then updating everything.
+
+```
+composer require drupal/localgov_microsites:^5.0 --update-with-dependencies --no-update
+composer require drupal/core-recommended:^11.3 drupal/core-composer-scaffold:^11.3  drupal/core-project-message:^11.3 --update-with-dependencies --no-update
+composer require drupal/core-dev:^11.3 brianium/paratest:^7.3 --dev --update-with-dependencies --no-update
+composer require 'drush/drush:^13.0' --no-update
+composer update
+drush updb
+drush cr
+```
+
+If you use config management to commit and deploy your config, you will also want to export the udpated configuration at this point.
+```
+drush cex
+```
 
 
 
